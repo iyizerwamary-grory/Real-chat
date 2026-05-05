@@ -1,0 +1,8 @@
+{
+  "name": "Real Chat",
+  "description": "A next-generation social platform combining immersive visual discovery with high-fidelity real-time messaging and AI-powered context.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
